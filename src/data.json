@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "title": "부산 청년 스타트업 아이디어 경진대회",
+    "organizer": "부산광역시 청년창업지원센터",
+    "category": "창업·아이디어",
+    "region": "부산",
+    "target": ["지역대학생우대", "전공무관"],
+    "interests": ["창업", "기획", "경영"],
+    "deadline": "2025-08-31",
+    "benefit": "최우수상 300만원, 입상팀 인큐베이팅 연계",
+    "description": "부산 지역 대학생이라면 전공 무관하게 지원 가능한 아이디어 경진대회입니다.",
+    "url": "https://example.com/contest1"
+  },
+  {
+    "id": 2,
+    "title": "경남 AI·데이터 분석 공모전",
+    "organizer": "경남테크노파크",
+    "category": "IT·개발",
+    "region": "경남",
+    "target": ["지역대학생우대", "이공계"],
+    "interests": ["AI", "데이터분석", "프로그래밍"],
+    "deadline": "2025-09-15",
+    "benefit": "대상 500만원, 우수상 200만원",
+    "description": "경남 소재 대학 재학생 우대. AI·머신러닝·데이터 시각화 주제 가능.",
+    "url": "https://example.com/contest2"
+  },
+  {
+    "id": 3,
+    "title": "2025 지역사회 봉사 리더십 캠프",
+    "organizer": "한국청소년활동진흥원",
+    "category": "봉사·리더십",
+    "region": "전국(지역거점)",
+    "target": ["지역대학생우대", "전공무관"],
+    "interests": ["봉사", "리더십", "커뮤니케이션"],
+    "deadline": "2025-07-20",
+    "benefit": "수료증 발급, 봉사시간 인정, 우수자 장학금",
+    "description": "각 지역 거점 대학 중심으로 운영. 지역 대학생 선발 우대.",
+    "url": "https://example.com/camp1"
+  },
+  {
+    "id": 4,
+    "title": "대구·경북 UX 디자인 해커톤",
+    "organizer": "DGB금융그룹 x 영남대학교",
+    "category": "디자인·UX",
+    "region": "대구",
+    "target": ["지역대학생우대", "디자인·IT계열"],
+    "interests": ["UI/UX", "디자인", "프론트엔드"],
+    "deadline": "2025-08-10",
+    "benefit": "최우수팀 해외연수 기회, 현직자 멘토링",
+    "description": "대구경북 소재 대학생 팀 우선 선발. 프론트엔드 개발자·디자이너 혼성팀 환영.",
+    "url": "https://example.com/hackathon1"
+  },
+  {
+    "id": 5,
+    "title": "광주 청년 문화기획 공모전",
+    "organizer": "광주문화재단",
+    "category": "문화·기획",
+    "region": "광주",
+    "target": ["지역대학생우대", "인문·예체능"],
+    "interests": ["기획", "문화콘텐츠", "글쓰기"],
+    "deadline": "2025-09-01",
+    "benefit": "우수작 실제 행사 연계, 기획비 지원",
+    "description": "광주 지역 대학생이 제안하는 청년 문화행사 기획안 공모.",
+    "url": "https://example.com/culture1"
+  }
+]
